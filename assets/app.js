@@ -443,6 +443,8 @@
       if (state.filters.state === 'unverified' && !unverified) return false;
       // 失效 = 停用或探测明确失败。
       if (state.filters.state === 'down' && (alive || unverified)) return false;
+      // 可搜索是可用源的子集：只有探测到关键词结果才为真。
+      if (state.filters.state === 'searchable' && (!alive || !st || !st.searchable)) return false;
       return true;
     }).sort(function (a, b) {
       // 先按状态分组：可用 → 未验证 → 失效（含停用、未记录）。
@@ -506,7 +508,9 @@
         '<div class="c-check"><input type="checkbox" data-sel="' + esc(s.id) + '"' + checked +
         ' aria-label="' + esc(t('选择')) + ' ' + esc(s.name) + '"></div>' +
         '<div class="name-cell"><div class="n"><span class="txt" title="' + esc(s.name) + '">' + esc(s.name) + '</span>' +
-        (auto ? '<span class="badge on">' + esc(t('自动')) + '</span>' : '') + '</div></div>' +
+        (auto ? '<span class="badge on">' + esc(t('自动')) + '</span>' : '') +
+        (st2 && st2.searchable && verdictOf(st2) === 'ok' ? '<span class="badge on" title="' + esc(t('该源支持关键词搜索')) + '">' + esc(t('可搜')) + '</span>' : '') +
+        '</div></div>' +
         '<div class="api-cell" data-act="copy" data-url="' + esc(s.api) + '" title="' + esc(t('点击复制：')) + esc(s.api) + '">' + esc(s.api) + '</div>' +
         '<div><span class="badge">' + esc(t(groupOf(s))) + '</span></div>' +
         '<div class="c-state"><span class="dot ' + stateCls + '"' + (hint ? ' title="' + esc(hint) + '"' : '') + '><i></i>' + esc(stateLabel) +
