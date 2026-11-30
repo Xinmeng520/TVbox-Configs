@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-30T08:50:34Z",
-  "next_update_at": "2026-12-07T08:50:34Z",
+  "updated_at": "2026-11-30T08:51:44Z",
+  "next_update_at": "2026-12-07T08:51:44Z",
   "interval_hours": 168,
-  "total": 77,
+  "total": 83,
   "alive": 57,
-  "unverified": 20,
-  "dead": 0,
-  "from_feed": 77,
-  "deduped": 22,
-  "duration_ms": 33914,
+  "unverified": 23,
+  "dead": 3,
+  "from_feed": 83,
+  "deduped": 24,
+  "duration_ms": 32701,
   "sources": [
     {
       "id": "91mdme-9ef4",
@@ -18,15 +18,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1051,
+      "latency_ms": 924,
       "searchable": true,
       "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1051
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 924
         }
       ]
     },
@@ -38,15 +43,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 292,
+      "latency_ms": 264,
       "searchable": true,
       "vods": 16,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 292
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 264
         }
       ]
     },
@@ -58,15 +68,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 5767,
+      "latency_ms": 193,
       "searchable": true,
       "vods": 5,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 5767
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 193
         }
       ]
     },
@@ -78,15 +93,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 490,
+      "latency_ms": 534,
       "searchable": true,
       "vods": 2,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 490
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 534
         }
       ]
     },
@@ -98,15 +118,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 5882,
+      "latency_ms": 252,
       "searchable": true,
       "vods": 5,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 5882
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 252
         }
       ]
     },
@@ -117,16 +142,22 @@
       "group": "综合",
       "origin": "feed",
       "enabled": true,
-      "state": "ok",
-      "latency_ms": 2334,
-      "searchable": true,
-      "vods": 3,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "state": "limited",
+      "reason": "timeout",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 2334
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
         }
       ]
     },
@@ -138,15 +169,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1150,
+      "latency_ms": 1190,
       "searchable": true,
       "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1150
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1190
         }
       ]
     },
@@ -158,15 +194,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 93,
+      "latency_ms": 99,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 93
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 99
         }
       ]
     },
@@ -178,15 +219,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 5864,
+      "latency_ms": 1137,
       "searchable": true,
       "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 5864
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1137
         }
       ]
     },
@@ -198,15 +244,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 725,
+      "latency_ms": 641,
       "searchable": false,
       "vods": 50,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 725
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 641
         }
       ]
     },
@@ -218,15 +269,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 282,
+      "latency_ms": 208,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 282
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 208
         }
       ]
     },
@@ -238,15 +294,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 907,
+      "latency_ms": 948,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 907
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 948
         }
       ]
     },
@@ -258,15 +319,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 883,
+      "latency_ms": 944,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 883
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 944
         }
       ]
     },
@@ -278,15 +344,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 514,
+      "latency_ms": 470,
       "searchable": true,
       "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 514
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 470
         }
       ]
     },
@@ -298,15 +369,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 615,
+      "latency_ms": 630,
       "searchable": true,
       "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 615
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 630
         }
       ]
     },
@@ -318,15 +394,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 458,
+      "latency_ms": 336,
       "searchable": false,
       "vods": 50,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 458
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 336
         }
       ]
     },
@@ -338,15 +419,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1717,
+      "latency_ms": 1657,
       "searchable": true,
       "vods": 9,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1717
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1657
         }
       ]
     },
@@ -358,15 +444,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1245,
+      "latency_ms": 1067,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1245
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1067
         }
       ]
     },
@@ -378,15 +469,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1007,
+      "latency_ms": 911,
       "searchable": true,
       "vods": 2,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1007
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 911
         }
       ]
     },
@@ -398,15 +494,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 108,
+      "latency_ms": 201,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 108
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 201
         }
       ]
     },
@@ -418,15 +519,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 169,
+      "latency_ms": 378,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 169
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 378
         }
       ]
     },
@@ -438,15 +544,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 357,
+      "latency_ms": 375,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 357
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 375
         }
       ]
     },
@@ -457,17 +568,21 @@
       "group": "综合",
       "origin": "feed",
       "enabled": true,
-      "state": "limited",
-      "reason": "timeout",
-      "latency_ms": 0,
+      "state": "ok",
+      "latency_ms": 635,
       "searchable": false,
-      "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "vods": 20,
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": false,
           "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 635
         }
       ]
     },
@@ -479,15 +594,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1117,
+      "latency_ms": 1268,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1117
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1268
         }
       ]
     },
@@ -500,15 +620,20 @@
       "enabled": true,
       "state": "limited",
       "reason": "empty",
-      "latency_ms": 294,
+      "latency_ms": 241,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": false,
           "ms": 294
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 241
         }
       ]
     },
@@ -520,15 +645,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 495,
+      "latency_ms": 535,
       "searchable": false,
       "vods": 50,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 495
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 535
         }
       ]
     },
@@ -540,15 +670,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1888,
+      "latency_ms": 1214,
       "searchable": true,
       "vods": 3,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1888
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1214
         }
       ]
     },
@@ -560,15 +695,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 158,
+      "latency_ms": 162,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 158
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 162
         }
       ]
     },
@@ -580,15 +720,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 356,
+      "latency_ms": 227,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 356
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 227
         }
       ]
     },
@@ -600,15 +745,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 196,
+      "latency_ms": 214,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 196
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 214
         }
       ]
     },
@@ -619,17 +769,21 @@
       "group": "综合",
       "origin": "feed",
       "enabled": true,
-      "state": "limited",
-      "reason": "timeout",
-      "latency_ms": 0,
-      "searchable": false,
-      "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "state": "ok",
+      "latency_ms": 918,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": false,
           "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 918
         }
       ]
     },
@@ -641,15 +795,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1162,
+      "latency_ms": 1197,
       "searchable": true,
       "vods": 5,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1162
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1197
         }
       ]
     },
@@ -661,15 +820,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 398,
+      "latency_ms": 128,
       "searchable": true,
       "vods": 9,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 398
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 128
         }
       ]
     },
@@ -681,15 +845,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 767,
+      "latency_ms": 988,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 767
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 988
         }
       ]
     },
@@ -701,15 +870,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 315,
+      "latency_ms": 223,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 315
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 223
         }
       ]
     },
@@ -721,15 +895,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 213,
+      "latency_ms": 151,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 213
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 151
         }
       ]
     },
@@ -741,15 +920,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 2070,
+      "latency_ms": 1804,
       "searchable": true,
       "vods": 2,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 2070
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1804
         }
       ]
     },
@@ -761,15 +945,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 144,
+      "latency_ms": 150,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 144
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 150
         }
       ]
     },
@@ -781,15 +970,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 716,
+      "latency_ms": 737,
       "searchable": true,
       "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 716
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 737
         }
       ]
     },
@@ -801,15 +995,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 241,
+      "latency_ms": 207,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 241
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 207
         }
       ]
     },
@@ -821,15 +1020,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 343,
+      "latency_ms": 269,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 343
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 269
         }
       ]
     },
@@ -841,15 +1045,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 562,
+      "latency_ms": 552,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 562
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 552
         }
       ]
     },
@@ -861,15 +1070,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 454,
+      "latency_ms": 382,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 454
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 382
         }
       ]
     },
@@ -885,10 +1099,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -902,15 +1121,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 764,
+      "latency_ms": 785,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 764
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 785
         }
       ]
     },
@@ -922,15 +1146,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 559,
+      "latency_ms": 345,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 559
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 345
         }
       ]
     },
@@ -942,15 +1171,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 376,
+      "latency_ms": 125,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 376
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 125
         }
       ]
     },
@@ -962,15 +1196,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1079,
+      "latency_ms": 317,
       "searchable": true,
       "vods": 8,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1079
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 317
         }
       ]
     },
@@ -983,15 +1222,20 @@
       "enabled": true,
       "state": "limited",
       "reason": "forbidden",
-      "latency_ms": 105,
+      "latency_ms": 74,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": false,
           "ms": 105
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 74
         }
       ]
     },
@@ -1003,15 +1247,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 537,
+      "latency_ms": 417,
       "searchable": true,
       "vods": 3,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 537
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 417
         }
       ]
     },
@@ -1023,15 +1272,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 989,
+      "latency_ms": 1030,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 989
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1030
         }
       ]
     },
@@ -1043,15 +1297,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 699,
+      "latency_ms": 188,
       "searchable": true,
       "vods": 3,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 699
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 188
         }
       ]
     },
@@ -1063,15 +1322,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 288,
+      "latency_ms": 206,
       "searchable": true,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 288
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 206
         }
       ]
     },
@@ -1083,15 +1347,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 332,
+      "latency_ms": 272,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 332
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 272
         }
       ]
     },
@@ -1104,15 +1373,20 @@
       "enabled": true,
       "state": "limited",
       "reason": "not_api",
-      "latency_ms": 255,
+      "latency_ms": 307,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": false,
           "ms": 255
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 307
         }
       ]
     },
@@ -1124,15 +1398,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 1551,
+      "latency_ms": 1465,
       "searchable": true,
       "vods": 3,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 1551
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1465
         }
       ]
     },
@@ -1144,15 +1423,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 831,
+      "latency_ms": 822,
       "searchable": true,
       "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 831
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 822
         }
       ]
     },
@@ -1168,10 +1452,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1186,15 +1475,20 @@
       "enabled": true,
       "state": "limited",
       "reason": "not_api",
-      "latency_ms": 124,
+      "latency_ms": 242,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": false,
           "ms": 124
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 242
         }
       ]
     },
@@ -1206,15 +1500,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 80,
+      "latency_ms": 60,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 80
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 60
         }
       ]
     },
@@ -1230,10 +1529,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1246,16 +1550,22 @@
       "group": "综合",
       "origin": "feed",
       "enabled": true,
-      "state": "ok",
-      "latency_ms": 747,
-      "searchable": true,
-      "vods": 1,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "state": "down",
+      "reason": "http_5xx",
+      "latency_ms": 92,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 747
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 92
         }
       ]
     },
@@ -1271,10 +1581,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1292,10 +1607,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1313,10 +1633,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1334,10 +1659,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1355,10 +1685,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1376,10 +1711,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1397,10 +1737,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1418,10 +1763,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1439,10 +1789,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1460,10 +1815,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1481,10 +1841,15 @@
       "latency_ms": 0,
       "searchable": false,
       "vods": 0,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
           "ok": false,
           "ms": 0
         }
@@ -1498,15 +1863,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 942,
+      "latency_ms": 809,
       "searchable": true,
       "vods": 2,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 942
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 809
         }
       ]
     },
@@ -1518,15 +1888,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 3033,
+      "latency_ms": 2391,
       "searchable": true,
       "vods": 12,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 3033
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 2391
         }
       ]
     },
@@ -1538,15 +1913,20 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 142,
+      "latency_ms": 160,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 142
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 160
         }
       ]
     },
@@ -1558,15 +1938,146 @@
       "origin": "feed",
       "enabled": true,
       "state": "ok",
-      "latency_ms": 155,
+      "latency_ms": 206,
       "searchable": false,
       "vods": 20,
-      "checked_at": "2026-11-30T08:50:34Z",
+      "checked_at": "2026-11-30T08:51:44Z",
       "history": [
         {
           "t": "2026-11-30T08:50:34Z",
           "ok": true,
           "ms": 155
+        },
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 206
+        }
+      ]
+    },
+    {
+      "id": "lbapibycom-8624",
+      "name": "AIvin",
+      "api": "http://lbapiby.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "down",
+      "reason": "http_5xx",
+      "latency_ms": 461,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 461
+        }
+      ]
+    },
+    {
+      "id": "hsckzyxyz-e46f",
+      "name": "黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "down",
+      "reason": "http_5xx",
+      "latency_ms": 66,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 66
+        }
+      ]
+    },
+    {
+      "id": "apibwzyzcom-a297",
+      "name": "百万",
+      "api": "https://api.bwzyz.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "conn",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "91jpzywcom-770f",
+      "name": "91-精品",
+      "api": "https://91jpzyw.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 167,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 167
+        }
+      ]
+    },
+    {
+      "id": "yyzywcjcom-a727",
+      "name": "优优",
+      "api": "https://www.yyzywcj.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 186,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 186
+        }
+      ]
+    },
+    {
+      "id": "xzybb2com-df13",
+      "name": "幸",
+      "api": "https://xzybb2.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-11-30T08:51:44Z",
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
         }
       ]
     }

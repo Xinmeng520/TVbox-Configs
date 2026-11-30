@@ -81,11 +81,6 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod",
       "detail": "https://api.wujinapi.me"
     },
-    "apixiaojizylive5d90": {
-      "name": "小鸡 - NSFW",
-      "api": "https://api.xiaojizy.live/provide/vod",
-      "detail": "https://api.xiaojizy.live"
-    },
     "apiyutucom4aa7": {
       "name": "玉兔 - NSFW",
       "api": "https://apiyutu.com/api.php/provide/vod",
@@ -141,6 +136,11 @@
       "api": "https://www.gdlsp.com/api/json.php",
       "detail": "https://www.gdlsp.com"
     },
+    "haohuazycom3cf6": {
+      "name": "豪华",
+      "api": "https://haohuazy.com/api.php/provide/vod",
+      "detail": "https://haohuazy.com"
+    },
     "heiliaozyapicom47f3": {
       "name": "黑料 - NSFW",
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
@@ -150,11 +150,6 @@
       "name": "红牛",
       "api": "http://hongniuzy2.com/api.php/provide/vod",
       "detail": "http://hongniuzy2.com"
-    },
-    "hsckzy888comc558": {
-      "name": "X色仓库",
-      "api": "https://hsckzy888.com/api.php/provide/vod",
-      "detail": "https://hsckzy888.com"
     },
     "huyazynet1b8a": {
       "name": "虎牙",
@@ -275,6 +270,11 @@
       "name": "天涯",
       "api": "https://tyyszyapi.com/api.php/provide/vod",
       "detail": "https://tyyszyapi.com"
+    },
+    "xingba222comb774": {
+      "name": "杏吧 - NSFW",
+      "api": "https://xingba222.com/api.php/provide/vod",
+      "detail": "https://xingba222.com"
     },
     "xrbspcom047a": {
       "name": "清水源",

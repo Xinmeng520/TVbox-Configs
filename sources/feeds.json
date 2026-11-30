@@ -1,10 +1,4 @@
 {
   "version": 1,
-  "feeds": [
-    {
-      "name": "box",
-      "url": "https://raw.githubusercontent.com/looomix/box/refs/heads/main/20260610.json",
-      "enabled": true
-    }
-  ]
+  "feeds": []
 }
