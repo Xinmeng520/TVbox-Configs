@@ -57,7 +57,7 @@ https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main
 | 质量校验 | 探活、去重；仅验证通过的源进入订阅，保留最近 8 期历史 |
 | 多端订阅 | 一处维护，同时输出 TVBox / 影视仓单仓、MoonTV 系、OuonnkiTV / KVideo / LibreTV、纯文本清单 |
 | 可视化管理 | 静态管理页支持新增、批量导入、测试、修改、删除，中英文切换，状态徽章与探测摘要 |
-| 云端生成 | 网页写入 `sources/sources.json` 后由 GitHub Actions 自动重新生成并发布 |
+| 云端生成 | 网页写入 `sources/sources.json`；点「立即重新生成」或等每天定时任务时由 GitHub Actions 生成一次并发布 |
 | 一次性订阅 | 源库链接抓取合并后即移除，失败项自动重试；删空全部源时队列同步清空，不会累积 |
 
 ---
@@ -98,7 +98,7 @@ https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main
 | 视频源 | 搜索、筛选、测试、编辑、删除、批量导入；删除记录阻止同一接口被重新加回 |
 | 自己部署 | Fork → Actions → Pages 步骤指引 |
 
-源库链接为一次性导入队列：云端抓取合并后即从 `sources/feeds.json` 移除，删空全部源时队列同步清空。网页写入 `sources/sources.json`，云端重新生成订阅。未设置令牌时为只读模式，可浏览与测试。
+源库链接为一次性导入队列：云端抓取合并后即从 `sources/feeds.json` 移除，删空全部源时队列同步清空。网页的增删改只写入 `sources/sources.json`，不会每次都跑工作流；改动攒着，点一次「立即重新生成」或等每天定时任务时统一生成。未设置令牌时为只读模式，可浏览与测试。
 
 ---
 
