@@ -380,15 +380,15 @@ func writeArtifacts(outDir, owner, repo, branch string, sites []model.Site, upda
 		return err
 	}
 	// A plain multi-warehouse list is accepted by TVBox builds that do not read
-	// the JSON index. Each line is "<name>,<config url>".
+	// the JSON index. Each line is "<name>,<config url>". The comment carries
+	// the publish time so the file is refreshed together with the other
+	// artifacts and users can tell whether their subscription is stale.
 	mirrors := mirror.List(owner, repo, branch, "api/tvbox.json")
 	var multi strings.Builder
 	multi.WriteString("# TVbox-Configs 多仓入口（名称,单仓配置地址）\n")
-	limit := 3
-	if len(mirrors) < limit {
-		limit = len(mirrors)
-	}
-	for _, m := range mirrors[:limit] {
+	stamp := strings.TrimSuffix(strings.ReplaceAll(updatedAt, "T", " "), "Z")
+	multi.WriteString("# 更新于 " + stamp + " UTC\n")
+	for _, m := range mirrors {
 		multi.WriteString(m.Name + "," + m.URL + "\n")
 	}
 	if err := gen.WriteText(filepath.Join(outDir, "tvbox.txt"), multi.String()); err != nil {
@@ -410,5 +410,5 @@ func writeArtifacts(outDir, owner, repo, branch string, sites []model.Site, upda
 	if err := gen.WriteJSON(filepath.Join(outDir, "mirror.json"), mf); err != nil {
 		return err
 	}
-	return gen.WriteJSON(filepath.Join(outDir, "index.json"), mirror.Index(owner, repo, branch, "api/tvbox.json"))
+	return gen.WriteJSON(filepath.Join(outDir, "index.json"), mirror.Index(owner, repo, branch, "api/tvbox.json", updatedAt))
 }
