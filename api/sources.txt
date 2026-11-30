@@ -1,2 +1,27 @@
 # TVbox-Configs 已验证视频源
-# 共 0 条，每行：名称|API|类型|状态
+# 共 25 条，每行：名称|API|类型|状态
+淘片|https://taopianapi.com/cjapi/mc10/vod/json.html|json|verified
+大众资源采集接口|https://cdn.dzzyapi.com/api.php/provide/vod|json|verified
+无水印资源网采集接口|https://api.wsyzy.net/api.php/provide/vod|json|verified
+天涯|https://tyyszy.com/api.php/provide/vod|json|verified
+闪电|https://sdzyapi.com/api.php/provide/vod|json|verified
+红牛|https://www.hongniuzy3.com/api.php/provide/vod|json|verified
+OK|https://api.okzyw.net/api.php/provide/vod|json|verified
+U酷|https://api.ukuapi.com/api.php/provide/vod|json|verified
+神马云|https://api.1080zyku.com/inc/apijson.php|json|verified
+无尽影视|https://api.wujinapi.com/api.php/provide/vod|json|verified
+wujinapi无尽|https://api.wujinapi.cc/api.php/provide/vod|json|verified
+优质|https://api.yzzy-api.com/inc/apijson.php|json|verified
+无尽资源3|https://api.wujinapi.net/api.php/provide/vod|json|verified
+虎牙|https://www.huyaapi.com/api.php/provide/vod/at/json|json|verified
+猫眼|https://maoyanzy.com/api.php/provide/vod|json|verified
+杏吧|https://xingba111.com/api.php/provide/vod|json|verified
+1080资源库|https://api.1080zyku.com/inc/api_mac10.php|json|verified
+非凡|https://cj.ffzyapi.com/api.php/provide/vod|json|verified
+大地资源网络|https://dadiapi.com/api.php/provide/vod|json|verified
+建安|http://154.219.117.232:9981/jacloudapi.php/provide/vod|json|verified
+百度云zy|https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod|json|verified
+大地|https://dadiapi.com/feifei2|json|verified
+樱花资源ᴴ|https://yhzy.cc/api.php/provide/vod|json|verified
+无广1线 非凡|https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json|json|verified
+艾旦影视|https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod|json|verified

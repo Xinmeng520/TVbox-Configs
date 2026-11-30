@@ -1,4 +1,130 @@
 {
   "cache_time": 7200,
-  "api_site": {}
+  "api_site": {
+    "1542191172327c08": {
+      "name": "建安",
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "detail": "http://154.219.117.232:9981"
+    },
+    "api1080zykucom6ec3": {
+      "name": "神马云",
+      "api": "https://api.1080zyku.com/inc/apijson.php",
+      "detail": "https://api.1080zyku.com"
+    },
+    "api1080zykucome686": {
+      "name": "1080资源库",
+      "api": "https://api.1080zyku.com/inc/api_mac10.php",
+      "detail": "https://api.1080zyku.com"
+    },
+    "apiokzywnet1dbd": {
+      "name": "OK",
+      "api": "https://api.okzyw.net/api.php/provide/vod",
+      "detail": "https://api.okzyw.net"
+    },
+    "apiukuapicom17e5": {
+      "name": "U酷",
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi.com"
+    },
+    "apiwsyzynetd8ed": {
+      "name": "无水印资源网采集接口",
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "detail": "https://api.wsyzy.net"
+    },
+    "apiwujinapiccd14a": {
+      "name": "wujinapi无尽",
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "detail": "https://api.wujinapi.cc"
+    },
+    "apiwujinapicom6886": {
+      "name": "无尽影视",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "detail": "https://api.wujinapi.com"
+    },
+    "apiwujinapinet6c23": {
+      "name": "无尽资源3",
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "detail": "https://api.wujinapi.net"
+    },
+    "apiyzzyapicom97cf": {
+      "name": "优质",
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "detail": "https://api.yzzy-api.com"
+    },
+    "cdndzzyapicom33ca": {
+      "name": "大众资源采集接口",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
+      "detail": "https://cdn.dzzyapi.com"
+    },
+    "cjffzyapicom1242": {
+      "name": "非凡",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://cj.ffzyapi.com"
+    },
+    "dadiapicom1ad5": {
+      "name": "大地资源网络",
+      "api": "https://dadiapi.com/api.php/provide/vod",
+      "detail": "https://dadiapi.com"
+    },
+    "dadiapicom4d3b": {
+      "name": "大地",
+      "api": "https://dadiapi.com/feifei2",
+      "detail": "https://dadiapi.com"
+    },
+    "hongniuzy3com086d": {
+      "name": "红牛",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy3.com"
+    },
+    "huyaapicom6b2c": {
+      "name": "虎牙",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/at/json",
+      "detail": "https://www.huyaapi.com"
+    },
+    "maoyanzycom804e": {
+      "name": "猫眼",
+      "api": "https://maoyanzy.com/api.php/provide/vod",
+      "detail": "https://maoyanzy.com"
+    },
+    "pzv88qzzio7c56": {
+      "name": "艾旦影视",
+      "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
+      "detail": "https://pz.v88.qzz.io"
+    },
+    "pzv88qzzioc708": {
+      "name": "百度云zy",
+      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
+      "detail": "https://pz.v88.qzz.io"
+    },
+    "sdzyapicom468e": {
+      "name": "闪电",
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "detail": "https://sdzyapi.com"
+    },
+    "taopianapicom02fd": {
+      "name": "淘片",
+      "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
+      "detail": "https://taopianapi.com"
+    },
+    "tyyszycomd058": {
+      "name": "天涯",
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "detail": "https://tyyszy.com"
+    },
+    "xingba111comb73b": {
+      "name": "杏吧",
+      "api": "https://xingba111.com/api.php/provide/vod",
+      "detail": "https://xingba111.com"
+    },
+    "yhzycc55e5": {
+      "name": "樱花资源ᴴ",
+      "api": "https://yhzy.cc/api.php/provide/vod",
+      "detail": "https://yhzy.cc"
+    },
+    "yonghuffzyapi8com6ce7": {
+      "name": "无广1线 非凡",
+      "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
+      "detail": "https://yonghu.ffzyapi8.com"
+    }
+  }
 }
