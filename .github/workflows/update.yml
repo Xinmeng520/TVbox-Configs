@@ -24,16 +24,18 @@ jobs:
     timeout-minutes: 8
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           # 需要完整历史：下面用 git log 比较源清单与产物的最后提交时间
           fetch-depth: 0
 
       - name: Setup Go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v6
         with:
           go-version-file: go.mod
-          cache: true
+          # 项目只用标准库、没有 go.sum，缓存既生成不了 key 也没东西可存，
+          # 关掉可以省掉一条 "Primary key was not generated" 警告。
+          cache: false
 
       - name: Build
         run: go build -o bin/tvboxgen ./cmd/tvboxgen
