@@ -2,39 +2,6 @@
   "spider": "",
   "sites": [
     {
-      "key": "taopianapicom-02fd",
-      "name": "淘片",
-      "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": "",
-      "group": "综合"
-    },
-    {
-      "key": "cdndzzyapicom-33ca",
-      "name": "大众资源采集接口",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "综合"
-    },
-    {
-      "key": "apiwsyzynet-d8ed",
-      "name": "无水印资源网采集接口",
-      "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": "",
-      "group": "综合"
-    },
-    {
       "key": "tyyszycom-d058",
       "name": "天涯",
       "type": 1,
@@ -57,12 +24,12 @@
       "group": "综合"
     },
     {
-      "key": "hongniuzy3com-086d",
-      "name": "红牛",
+      "key": "taopianapicom-02fd",
+      "name": "淘片",
       "type": 1,
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
+      "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
+      "searchable": 0,
+      "quickSearch": 0,
       "filterable": 1,
       "ext": "",
       "group": "综合"
@@ -79,10 +46,10 @@
       "group": "综合"
     },
     {
-      "key": "apiukuapicom-17e5",
-      "name": "U酷",
+      "key": "cdndzzyapicom-33ca",
+      "name": "大众资源采集接口",
       "type": 1,
-      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -90,12 +57,23 @@
       "group": "综合"
     },
     {
-      "key": "api1080zykucom-6ec3",
-      "name": "神马云",
+      "key": "hongniuzy3com-086d",
+      "name": "红牛",
       "type": 1,
-      "api": "https://api.1080zyku.com/inc/apijson.php",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "综合"
+    },
+    {
+      "key": "apiwsyzynet-d8ed",
+      "name": "无水印资源网采集接口",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
       "filterable": 1,
       "ext": "",
       "group": "综合"
@@ -105,28 +83,6 @@
       "name": "无尽影视",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "综合"
-    },
-    {
-      "key": "apiwujinapicc-d14a",
-      "name": "wujinapi无尽",
-      "type": 1,
-      "api": "https://api.wujinapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "综合"
-    },
-    {
-      "key": "apiyzzy-apicom-97cf",
-      "name": "优质",
-      "type": 1,
-      "api": "https://api.yzzy-api.com/inc/apijson.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -156,21 +112,43 @@
       "group": "综合"
     },
     {
-      "key": "maoyanzycom-804e",
-      "name": "猫眼",
+      "key": "apiwujinapicc-d14a",
+      "name": "wujinapi无尽",
       "type": 1,
-      "api": "https://maoyanzy.com/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 1,
       "ext": "",
       "group": "综合"
     },
     {
-      "key": "xingba111com-b73b",
-      "name": "杏吧",
+      "key": "apiyzzy-apicom-97cf",
+      "name": "优质",
       "type": 1,
-      "api": "https://xingba111.com/api.php/provide/vod",
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "综合"
+    },
+    {
+      "key": "api1080zykucom-6ec3",
+      "name": "神马云",
+      "type": 1,
+      "api": "https://api.1080zyku.com/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "综合"
+    },
+    {
+      "key": "apiukuapicom-17e5",
+      "name": "U酷",
+      "type": 1,
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -189,10 +167,32 @@
       "group": "综合"
     },
     {
-      "key": "cjffzyapicom-1242",
-      "name": "非凡",
+      "key": "dadiapicom-4d3b",
+      "name": "大地",
       "type": 1,
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "api": "https://dadiapi.com/feifei2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "综合"
+    },
+    {
+      "key": "xingba111com-b73b",
+      "name": "杏吧",
+      "type": 1,
+      "api": "https://xingba111.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "综合"
+    },
+    {
+      "key": "maoyanzycom-804e",
+      "name": "猫眼",
+      "type": 1,
+      "api": "https://maoyanzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -222,21 +222,10 @@
       "group": "综合"
     },
     {
-      "key": "pzv88qzzio-c708",
-      "name": "百度云zy",
+      "key": "cjffzyapicom-1242",
+      "name": "非凡",
       "type": 1,
-      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "综合"
-    },
-    {
-      "key": "dadiapicom-4d3b",
-      "name": "大地",
-      "type": 1,
-      "api": "https://dadiapi.com/feifei2",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -248,6 +237,17 @@
       "name": "樱花资源ᴴ",
       "type": 1,
       "api": "https://yhzy.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "综合"
+    },
+    {
+      "key": "pzv88qzzio-c708",
+      "name": "百度云zy",
+      "type": 1,
+      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
