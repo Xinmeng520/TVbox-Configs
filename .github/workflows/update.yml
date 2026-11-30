@@ -25,6 +25,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # 需要完整历史：下面用 git log 比较源清单与产物的最后提交时间
+          fetch-depth: 0
 
       - name: Setup Go
         uses: actions/setup-go@v5
@@ -37,8 +40,20 @@ jobs:
 
       - name: Generate configs
         env:
-          FORCE: ${{ github.event.inputs.force || 'false' }}
+          INPUT_FORCE: ${{ github.event.inputs.force || 'false' }}
         run: |
+          # 网页的增删改只写 sources/sources.json，不会触发工作流。这里补一条规则：
+          # 只要源清单比已发布的 status.json 更新，就忽略 7 天间隔、强制生成一次。
+          FORCE="$INPUT_FORCE"
+          if [ "$FORCE" != "true" ]; then
+            src_ts=$(git log -1 --format=%ct -- sources/sources.json 2>/dev/null || echo 0)
+            api_ts=$(git log -1 --format=%ct -- api/status.json 2>/dev/null || echo 0)
+            : "${src_ts:=0}"; : "${api_ts:=0}"
+            if [ "$src_ts" -gt "$api_ts" ]; then
+              FORCE=true
+              echo "源清单有未发布的改动，强制生成一次"
+            fi
+          fi
           REPO_NAME="${GITHUB_REPOSITORY#*/}"
           BRANCH_NAME="${GITHUB_REF_NAME:-main}"
           ./bin/tvboxgen -force=$FORCE -workers=16 -timeout=10s -budget=240s -history=8 \
