@@ -109,8 +109,9 @@ type IndexEntry struct {
 }
 
 type Index struct {
-	Name string       `json:"name"`
-	Urls []IndexEntry `json:"urls"`
+	Name      string       `json:"name"`
+	UpdatedAt string       `json:"updated_at,omitempty"`
+	Urls      []IndexEntry `json:"urls"`
 }
 
 // Feed is one remote source list that is merged into sources/sources.json.
