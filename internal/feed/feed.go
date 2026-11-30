@@ -22,6 +22,33 @@ const ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 
 var stripSuffix = []string{"影视资源站", "资源站", "采集站", "接口站", "资源", "影视站"}
 
+// normalizeFeedURL accepts the GitHub web URLs people actually paste and
+// returns the raw file endpoint. A blob page parses as HTML (zero sources),
+// which would leave the one-shot feed in the queue forever.
+func normalizeFeedURL(raw string) string {
+	raw = strings.TrimSpace(raw)
+	u, err := url.Parse(raw)
+	if err != nil || u.Host == "" {
+		return raw
+	}
+	if !strings.EqualFold(strings.TrimPrefix(u.Host, "www."), "github.com") {
+		return raw
+	}
+	segs := strings.Split(strings.Trim(u.Path, "/"), "/")
+	if len(segs) < 5 {
+		return raw
+	}
+	mode := strings.ToLower(segs[2])
+	if mode != "blob" && mode != "raw" {
+		return raw
+	}
+	path := strings.Join(segs[4:], "/")
+	if path == "" {
+		return raw
+	}
+	return "https://raw.githubusercontent.com/" + segs[0] + "/" + segs[1] + "/" + segs[3] + "/" + path
+}
+
 // Fetch downloads one remote list (text or json) and returns its sources.
 func Fetch(rawURL string, timeout time.Duration) ([]model.Source, error) {
 	if timeout <= 0 {
@@ -38,6 +65,10 @@ func Fetch(rawURL string, timeout time.Duration) ([]model.Source, error) {
 		TLSClientConfig: &tls.Config{InsecureSkipVerify: true},
 	}}
 	var lastErr error
+	// Users often paste a GitHub blob page instead of the raw file. Fetching
+	// the page returns HTML, which parses to zero sources and leaves the feed
+	// stuck in the one-shot queue forever. Normalise it to the raw endpoint.
+	rawURL = normalizeFeedURL(rawURL)
 	for attempt := 0; attempt < 2; attempt++ {
 		if attempt > 0 {
 			time.Sleep(time.Second)
@@ -90,17 +121,23 @@ type item struct {
 	URL      string `json:"url"`
 	API      string `json:"api"`
 	BaseURL  string `json:"baseUrl"`
-	Enabled  *bool  `json:"enabled"`
-	Enabled2 *bool  `json:"isEnabled"`
+	Enabled  any    `json:"enabled"`
+	Enabled2 any    `json:"isEnabled"`
 }
 
-// disabled reports an explicit upstream kill switch; nil means enabled.
+// disabled reports an explicit upstream kill switch. Public lists write the
+// flag as true/false, 1/0, "true"/"false" or "yes"/"no"; nil means enabled.
 func (it item) disabled() bool {
-	if it.Enabled != nil {
-		return !*it.Enabled
-	}
-	if it.Enabled2 != nil {
-		return !*it.Enabled2
+	for _, raw := range []any{it.Enabled, it.Enabled2} {
+		switch v := raw.(type) {
+		case bool:
+			return !v
+		case float64:
+			return v == 0
+		case string:
+			s := strings.ToLower(strings.TrimSpace(v))
+			return s == "false" || s == "0" || s == "no" || s == "off" || s == "disabled"
+		}
 	}
 	return false
 }
@@ -217,7 +254,14 @@ func parseLines(text string) []model.Source {
 		if line == "" || strings.HasPrefix(line, "#") {
 			continue
 		}
-		cols := strings.Split(line, "|")
+		cols := strings.SplitN(line, "|", 2)
+		// Multi-repo TXT exports use "name,url" instead of "name|url".
+		if len(cols) < 2 {
+			if parts := strings.SplitN(line, ",", 2); len(parts) == 2 &&
+				strings.HasPrefix(strings.TrimSpace(parts[1]), "http") {
+				cols = parts
+			}
+		}
 		name, api := "", ""
 		if len(cols) >= 2 {
 			name = strings.TrimSpace(cols[0])
@@ -248,7 +292,7 @@ func source(name, api string) model.Source {
 	return model.Source{
 		Name:    name,
 		API:     api,
-		Group:   groupFor(name),
+		Group:   GroupFor(name),
 		Enabled: true,
 		Origin:  "feed",
 	}
@@ -284,10 +328,28 @@ func cleanName(name, api string) string {
 	return name
 }
 
-func groupFor(name string) string {
-	for _, g := range []string{"动漫", "综艺", "短剧"} {
-		if strings.Contains(name, g) {
-			return g
+// GroupFor gives the admin page useful buckets. Mature sources are only
+// labelled, never removed or excluded from the published configs — the user
+// decides what to watch. The label lets people filter them out in one click.
+func GroupFor(name string) string {
+	lower := strings.ToLower(name)
+	groups := []struct {
+		words []string
+		group string
+	}{
+		{[]string{"nsfw", "成人", "福利", "番号", "麻豆", "杏吧", "黑料", "老色", "色猫", "aivin"}, "成人"},
+		{[]string{"动漫", "动画", "番剧", "二次元"}, "动漫"},
+		{[]string{"综艺", "真人秀"}, "综艺"},
+		{[]string{"短剧", "微短剧"}, "短剧"},
+		{[]string{"少儿", "儿童", "儿歌"}, "少儿"},
+		{[]string{"体育", "足球", "篮球"}, "体育"},
+		{[]string{"新闻", "资讯"}, "资讯"},
+	}
+	for _, g := range groups {
+		for _, w := range g.words {
+			if strings.Contains(lower, strings.ToLower(w)) {
+				return g.group
+			}
 		}
 	}
 	return "综合"
