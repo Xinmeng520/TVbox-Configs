@@ -111,6 +111,11 @@
       "api": "https://apiyutu.com/api.php/provide/vod",
       "detail": "https://apiyutu.com"
     },
+    "apiyyzytvvip7720": {
+      "name": "优质库1080zyk",
+      "api": "https://api.yyzy-tv.vip/inc/api_mac10.php",
+      "detail": "https://api.yyzy-tv.vip"
+    },
     "apizuidapicoma691": {
       "name": "最大 (api.zuidapi.com 2)",
       "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -136,6 +141,11 @@
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "detail": "http://caiji.dyttzyapi.com"
     },
+    "caijikuaichezyorg28a3": {
+      "name": "快车 (caiji.kuaichezy.org 2)",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "detail": "https://caiji.kuaichezy.org"
+    },
     "caijimaotaizyccc199": {
       "name": "茅台 (caiji.maotaizy.cc 2)",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
@@ -150,6 +160,11 @@
       "name": "量子",
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "detail": "https://cj.lzcaiji.com"
+    },
+    "cjlziapicome175": {
+      "name": "量子备用",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://cj.lziapi.com"
     },
     "cjrycjapicom1977": {
       "name": "如意 (cj.rycjapi.com 2)",
@@ -336,6 +351,11 @@
       "api": "https://www.suboziyuan.net/api.php/provide/vod",
       "detail": "https://www.suboziyuan.net"
     },
+    "suoniapicom3e78": {
+      "name": "索尼 (suoniapi.com 2)",
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "detail": "https://suoniapi.com"
+    },
     "suonizynetb5a2": {
       "name": "索尼",
       "api": "https://suonizy.net/api.php/provide/vod",
@@ -360,6 +380,11 @@
       "name": "清水源",
       "api": "https://www.xrbsp.com/api/json.php",
       "detail": "https://www.xrbsp.com"
+    },
+    "xsdsdzyapicomde41": {
+      "name": "闪电 (xsd.sdzyapi.com 2)",
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "detail": "https://xsd.sdzyapi.com"
     },
     "zuidazymee023": {
       "name": "最大",

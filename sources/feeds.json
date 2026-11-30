@@ -1,10 +1,4 @@
 {
   "version": 1,
-  "feeds": [
-    {
-      "name": "github.com",
-      "url": "https://github.com/puppet680/cms-config/blob/main/full_status.json",
-      "enabled": true
-    }
-  ]
+  "feeds": []
 }

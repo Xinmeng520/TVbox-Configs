@@ -5,7 +5,7 @@
       "id": "91mdme-9ef4",
       "name": "麻豆 - NSFW",
       "api": "https://91md.me/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -13,7 +13,7 @@
       "id": "155apicom-b897",
       "name": "155 - NSFW",
       "api": "https://155api.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -21,7 +21,7 @@
       "id": "apiyutucom-4aa7",
       "name": "玉兔 - NSFW",
       "api": "https://apiyutu.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -29,7 +29,7 @@
       "id": "fhapi9com-dd5b",
       "name": "番号 - NSFW",
       "api": "http://fhapi9.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -37,7 +37,7 @@
       "id": "apilsbzy1com-d376",
       "name": "老色逼 - NSFW",
       "api": "https://apilsbzy1.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -45,7 +45,7 @@
       "id": "apixiaojizylive-5d90",
       "name": "小鸡 - NSFW",
       "api": "https://api.xiaojizy.live/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -53,7 +53,7 @@
       "id": "apidanaizicom-5808",
       "name": "大奶子 - NSFW",
       "api": "https://apidanaizi.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -61,7 +61,7 @@
       "id": "jkunzyapicom-0029",
       "name": "jkun - NSFW",
       "api": "https://jkunzyapi.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -69,7 +69,7 @@
       "id": "lbapi9com-3ad0",
       "name": "乐播 - NSFW",
       "api": "https://lbapi9.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -77,7 +77,7 @@
       "id": "naixxzycom-6e0f",
       "name": "奶香 - NSFW",
       "api": "https://Naixxzy.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -85,7 +85,7 @@
       "id": "beiyongslapibfcom-7cb2",
       "name": "森林 - NSFW",
       "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -93,7 +93,7 @@
       "id": "apiljcom-3802",
       "name": "辣椒 - NSFW",
       "api": "https://apilj.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -101,7 +101,7 @@
       "id": "shayuapicom-ceaf",
       "name": "鲨鱼 - NSFW",
       "api": "https://shayuapi.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -109,7 +109,7 @@
       "id": "apidouapicc-fb26",
       "name": "豆豆 - NSFW",
       "api": "https://api.douapi.cc/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -117,7 +117,7 @@
       "id": "apiddapicc-3751",
       "name": "滴滴 - NSFW",
       "api": "https://api.ddapi.cc/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -125,7 +125,7 @@
       "id": "heiliaozyapicom-47f3",
       "name": "黑料 - NSFW",
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -133,7 +133,7 @@
       "id": "thzy1me-83c3",
       "name": "桃花 - NSFW",
       "api": "https://thzy1.me/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -141,7 +141,7 @@
       "id": "jingpinxcom-d5f6",
       "name": "精品 - NSFW",
       "api": "https://www.jingpinx.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -149,7 +149,7 @@
       "id": "apisouavzywnet-1b3f",
       "name": "souavZY - NSFW",
       "api": "https://api.souavzyw.net/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -157,7 +157,7 @@
       "id": "msniicom-6305",
       "name": "美少女 - NSFW",
       "api": "https://www.msnii.com/api/json.php",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -165,7 +165,7 @@
       "id": "pgxdycom-1404",
       "name": "黄AVZY - NSFW",
       "api": "https://www.pgxdy.com/api/json.php",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -173,7 +173,7 @@
       "id": "kxgavcom-ba11",
       "name": "白嫖 - NSFW",
       "api": "https://www.kxgav.com/api/json.php",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -181,7 +181,7 @@
       "id": "xingba222com-b774",
       "name": "杏吧 - NSFW",
       "api": "https://xingba222.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -189,7 +189,7 @@
       "id": "dadiapicom-6f2f",
       "name": "大地 - NSFW",
       "api": "https://dadiapi.com/feifei",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -197,7 +197,7 @@
       "id": "caijisemaozynet-37da",
       "name": "色猫 - NSFW",
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -205,7 +205,7 @@
       "id": "aosikazycom-c8ae",
       "name": "奥斯卡 - NSFW",
       "api": "https://aosikazy.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -469,7 +469,7 @@
       "id": "caijisemaozynet-dfe0",
       "name": "色猫",
       "api": "https://caiji.semaozy.net/inc/api.php",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -621,7 +621,7 @@
       "id": "lbapibycom-8624",
       "name": "AIvin",
       "api": "http://lbapiby.com/api.php/provide/vod",
-      "group": "综合",
+      "group": "成人",
       "enabled": true,
       "origin": "feed"
     },
@@ -789,6 +789,46 @@
       "id": "hhzyapicom-0fd9",
       "name": "豪华 (hhzyapi.com 2)",
       "api": "https://hhzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "apiyyzy-tvvip-7720",
+      "name": "优质库1080zyk",
+      "api": "https://api.yyzy-tv.vip/inc/api_mac10.php",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "cjlziapicom-e175",
+      "name": "量子备用",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "suoniapicom-3e78",
+      "name": "索尼 (suoniapi.com 2)",
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "caijikuaichezyorg-28a3",
+      "name": "快车 (caiji.kuaichezy.org 2)",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "xsdsdzyapicom-de41",
+      "name": "闪电 (xsd.sdzyapi.com 2)",
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
       "group": "综合",
       "enabled": true,
       "origin": "feed"
