@@ -36,6 +36,11 @@
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
       "detail": "https://api.niuniuzy.me"
     },
+    "apisouavzyvip25f9": {
+      "name": "搜avX站",
+      "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
+      "detail": "https://api.souavzy.vip"
+    },
     "apiukuapi88com5c8f": {
       "name": "U酷影视",
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
@@ -116,6 +121,16 @@
       "api": "https://cj.yayazy.net/api.php/provide/vod",
       "detail": "https://cj.yayazy.net"
     },
+    "ckbh1xyz4372": {
+      "name": "ck百货",
+      "api": "https://ckbh1.xyz/api.php/provide/vod/?ac=list",
+      "detail": "https://ckbh1.xyz"
+    },
+    "ckzyme22a4": {
+      "name": "CK伦理",
+      "api": "https://ckzy.me/api.php/provide/vod/at/xml/?ac=list",
+      "detail": "https://ckzy.me"
+    },
     "dadiapicom6f2f": {
       "name": "大地 - NSFW",
       "api": "https://dadiapi.com/feifei",
@@ -185,6 +200,11 @@
       "name": "新极品",
       "api": "https://jipinvip1.com/api.php/provide/vod",
       "detail": "https://jipinvip1.com"
+    },
+    "jsonxingba222comdcf2": {
+      "name": "杏吧",
+      "api": "https://json.xingba222.com/api.php/provide/vod/",
+      "detail": "https://json.xingba222.com"
     },
     "jszyapicom1d31": {
       "name": "极速",

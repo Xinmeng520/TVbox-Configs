@@ -568,6 +568,70 @@
       "group": "综合",
       "enabled": true,
       "origin": "feed"
+    },
+    {
+      "id": "jsonxingba222com-dcf2",
+      "name": "杏吧",
+      "api": "https://json.xingba222.com/api.php/provide/vod/",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "jxbfhsckcom-8cc3",
+      "name": "黄色仓库",
+      "api": "https://jx.bfhsck.com/m3u8/?url=",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "apixjzyapixyz-f417",
+      "name": "小鸡",
+      "api": "https://api.xjzyapi.xyz/provide/vod?at=xml\u0026ac=list",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "ckbh1xyz-4372",
+      "name": "ck百货",
+      "api": "https://ckbh1.xyz/api.php/provide/vod/?ac=list",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "siwazywtv-5b5b",
+      "name": "丝袜资源网",
+      "api": "https://www.siwazyw.tv/api.php/provide/vod/at/json/",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "ckzyme-22a4",
+      "name": "CK伦理",
+      "api": "https://ckzy.me/api.php/provide/vod/at/xml/?ac=list",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "apisouavzyvip-25f9",
+      "name": "搜avX站",
+      "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
+    },
+    {
+      "id": "apizuiseapicom-839f",
+      "name": "最色",
+      "api": "https://api.zuiseapi.com/api.php/provide/vod/?ac=list",
+      "group": "综合",
+      "enabled": true,
+      "origin": "feed"
     }
   ],
   "removed": [
