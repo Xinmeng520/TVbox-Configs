@@ -126,6 +126,15 @@ func main() {
 	// one entry per endpoint: the link decides, display names are never merged
 	allList, dup := gen.Dedupe(kept)
 
+	// Re-classify scraped sources on every run so entries already stored in
+	// sources.json pick up the current buckets. Manual entries keep whatever
+	// group the user set; nothing is removed or excluded at this stage.
+	for i := range allList {
+		if allList[i].Origin == "feed" {
+			allList[i].Group = feed.GroupFor(allList[i].Name)
+		}
+	}
+
 	// 不做内容过滤：源是用户自己的清单，去重之后原样进入探活与发布。
 	list := allList
 
