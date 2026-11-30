@@ -48,7 +48,7 @@ If it fails, try the backups in order:
 | Quality checks | Probes and deduplicates sources; only verified ones are published, with the last 8 check results kept |
 | Multi-client | One source list feeds TVBox / YSC, MoonTV family, OuonnkiTV / KVideo / LibreTV and plain-text output |
 | Visual admin | Static page for add, bulk import, test, edit and delete, with language switcher, badges and probe summary |
-| Cloud generation | Page writes `sources/sources.json`; GitHub Actions regenerates and publishes automatically |
+| Cloud generation | Page writes `sources/sources.json`; clicking "Regenerate now" (or the daily schedule) runs GitHub Actions once to publish |
 | One-shot feeds | Feed URLs are removed after being fetched and merged; failures are retried; deleting all sources clears the queue |
 
 ---
@@ -89,7 +89,7 @@ If it fails, try the backups in order:
 | Sources | Search, filter, test, edit, delete, bulk import; deleted endpoints stay blocked |
 | Self-host | Fork → Actions → Pages checklist |
 
-Feed URLs are a one-shot import queue: the cloud fetches and merges them, then removes them from `sources/feeds.json`; deleting all sources clears the queue too. The page writes `sources/sources.json` and the cloud regenerates subscriptions. Without a token the page is read-only for browsing and testing.
+Feed URLs are a one-shot import queue: the cloud fetches and merges them, then removes them from `sources/feeds.json`; deleting all sources clears the queue too. Page edits only write `sources/sources.json` — no workflow runs per edit; changes are batched and published when you click "Regenerate now" or when the daily schedule fires. Without a token the page is read-only for browsing and testing.
 
 ---
 
