@@ -27,6 +27,10 @@
   var BRANCH = 'main';
   var API = 'https://api.github.com/repos/' + OWNER + '/' + REPO;
   var TOKEN_KEY = 'tvbox_configs_pat';
+  // 写完仓库不自动跑云端生成：每次提交都触发一次 Actions 既费额度，
+  // 也会让同一条改动排进好几个队列。这里只记「有待生成的改动」，
+  // 由用户点「立即重新生成」或在下次定时任务里统一生成。
+  var PENDING_KEY = 'tvbox_pending_publish';
   // Search keyword sent to CMS APIs. Must stay Chinese: probe servers expect a
   // real title, an English translation would return no results.
   var KEYWORD = '庆余年';
@@ -61,6 +65,7 @@
 
   var state = {
     token: localStorage.getItem(TOKEN_KEY) || '',
+    pendingPublish: localStorage.getItem(PENDING_KEY) === '1',
     status: null,
     groups: [],
     sources: [],
@@ -243,11 +248,20 @@
     return key ? t(key) : String(reason);
   }
 
-  // 只有三种对外状态：可用、未验证、失效。
-  // 无探测记录、已停用、探测失败一律归为失效——它们不会进入订阅。
+  // 三种对外状态：可用、未验证、失效。
+  // 还没探测过的源（刚新增）算未验证，不能直接判死；停用仍然归入失效。
+  function verdictOf(st) {
+    if (st && st.enabled === false) return 'dead';
+    if (!st || !st.state) return 'pending';
+    if (st.state === 'ok') return 'ok';
+    if (st.state === 'limited') return 'limited';
+    return 'dead';
+  }
+
   function stateMeta(st) {
-    if (st && st.enabled && st.state === 'ok') return { cls: 'ok', label: t('可用') };
-    if (st && st.enabled && st.state === 'limited') return { cls: 'warn', label: t('未验证') };
+    var v = verdictOf(st);
+    if (v === 'ok') return { cls: 'ok', label: t('可用') };
+    if (v === 'limited' || v === 'pending') return { cls: 'warn', label: t('未验证') };
     return { cls: 'bad', label: t('失效') };
   }
 
@@ -279,10 +293,10 @@
     var alive = 0, unverified = 0, dead = 0, off = 0;
     srcs.forEach(function (s) {
       var r = statusOf(s.id);
-      if (!r || !r.enabled) { if (r && !r.enabled) off++; dead++; return; }
-      if (r.state === 'ok') alive++;
-      else if (r.state === 'limited') unverified++;
-      else dead++;
+      var v = verdictOf(r);
+      if (v === 'ok') alive++;
+      else if (v === 'limited' || v === 'pending') unverified++;
+      else { dead++; if (r && r.enabled === false) off++; }
     });
     // 徽章和统计行都读这一份数字，避免同一个页面出现两套口径。
     state.counts = st ? { alive: alive, unverified: unverified, dead: dead, off: off } : null;
@@ -423,11 +437,11 @@
       var hay = (s.name + ' ' + s.api).toLowerCase();
       if (q && hay.indexOf(q) < 0) return false;
       if (state.filters.group !== 'all' && groupOf(s) !== state.filters.group) return false;
-      var alive = st && st.enabled && st.state === 'ok';
-      var unverified = st && st.enabled && st.state === 'limited';
+      var alive = verdictOf(st) === 'ok';
+      var unverified = verdictOf(st) === 'limited' || verdictOf(st) === 'pending';
       if (state.filters.state === 'alive' && !alive) return false;
       if (state.filters.state === 'unverified' && !unverified) return false;
-      // 失效 = 非可用且非未验证，包含停用与无探测记录。
+      // 失效 = 停用或探测明确失败。
       if (state.filters.state === 'down' && (alive || unverified)) return false;
       return true;
     }).sort(function (a, b) {
@@ -452,9 +466,10 @@
   }
 
   function statusRank(st) {
-    // 0 = 可用，1 = 未验证，2 = 失效/停用/无记录：可用永远在最前面。
-    if (st && st.enabled && st.state === 'ok') return 0;
-    if (st && st.enabled && st.state === 'limited') return 1;
+    // 0 = 可用，1 = 未验证（含尚未检测），2 = 失效/停用：可用永远在最前面。
+    var v = verdictOf(st);
+    if (v === 'ok') return 0;
+    if (v === 'limited' || v === 'pending') return 1;
     return 2;
   }
 
@@ -484,6 +499,7 @@
         : res ? (res.ok ? 'ok' : (res.state === 'limited' ? 'warn' : 'bad')) : meta.cls;
       // 悬停显示原因：能区分“真失效”和“探测端到不了”。
       var hint = res && !res.ok ? (res.reason ? reasonText(res.reason) : (res.note || '')) : reasonText(st2 && st2.reason);
+      if (!hint && verdictOf(st2) === 'pending') hint = t('尚未检测：点「立即重新生成」后才会验证并发布');
       var auto = s.origin === 'feed';
       var checked = state.selected[s.id] ? ' checked' : '';
       return '<div class="row grid-cols" data-id="' + esc(s.id) + '">' +
@@ -575,14 +591,12 @@
         state.removed = doc.removed || [];
         ids.forEach(function (id) { delete state.results[id]; delete state.pending[id]; });
         state.selected = {};
-        return clearFeedsIfEmpty(doc.sources.length).then(function (cleared) {
-          return dispatchWorkflow().then(function (triggered) { return { triggered: triggered, cleared: cleared }; });
-        });
-      }).then(function (res) {
+        markPending();
+        return clearFeedsIfEmpty(doc.sources.length).then(function (cleared) { return { cleared: cleared }; });
+      }).then(function (out) {
         renderAll();
-        toast(t('已删除 ') + ids.length + t(' 个源') + (res.cleared ? t('，已清空源库订阅') : '') +
-          (res.triggered ? t('，后台正在重新生成（约 2 分钟）') : t('，等待下一次自动更新')));
-        scheduleRefresh();
+        toast(t('已删除 ') + ids.length + t(' 个源') + (out.cleared ? t('，已清空源库订阅') : '') +
+          t('，点「立即重新生成」后同步到订阅'));
       });
     }).catch(function (err) {
       renderAll();
@@ -604,6 +618,7 @@
     renderGroups();
     renderRows();
     renderRemoved();
+    renderPending();
   }
 
   /* ---------------- probing: cloud workflow first ---------------- */
@@ -762,18 +777,46 @@
       method: 'POST',
       headers: Object.assign({ 'Content-Type': 'application/json' }, authHeaders()),
       body: JSON.stringify({ ref: BRANCH, inputs: inputs })
-    }).then(function (r) { return r.status === 204; }).catch(function () { return false; });
+    }).then(function (r) {
+      var ok = r.status === 204;
+      if (ok) clearPending();
+      return ok;
+    }).catch(function () { return false; });
   }
 
-  // clearRemoved drops the deleted-endpoint blocklist. restore also kicks off a
-  // run right away, so the feeds bring their entries back in one step.
+  /* ---------------- pending publish ---------------- */
+  // 只写仓库、不跑工作流：改动先挂在本地，等用户点「立即重新生成」或
+  // 下一次定时任务统一生成一次，避免每提交一次就多跑一个 Actions。
+
+  function markPending() {
+    state.pendingPublish = true;
+    try { localStorage.setItem(PENDING_KEY, '1'); } catch (e) { /* 隐私模式下忽略 */ }
+    renderPending();
+  }
+
+  function clearPending() {
+    if (!state.pendingPublish) return;
+    state.pendingPublish = false;
+    try { localStorage.removeItem(PENDING_KEY); } catch (e) { /* 同上 */ }
+    renderPending();
+  }
+
+  function renderPending() {
+    var el = $('#pendingFlag');
+    if (el) el.hidden = !state.pendingPublish;
+    var btn = $('#btnDispatch');
+    if (btn) btn.classList.toggle('primary', !!state.pendingPublish);
+  }
+
+  // clearRemoved drops the deleted-endpoint blocklist. Neither path runs a
+  // workflow: like every other write it only marks a pending publish.
   function clearRemoved(restore) {
     if (!state.token) { openToken(); return; }
     var n = (state.removed || []).length;
     if (!n) return;
     var msg = restore
-      ? t('恢复被删源？会清空 ') + n + t(' 条删除记录并立即重新生成，源库里的条目会回来（手动删掉的、源库也没有的例外）。')
-      : t('清空 ') + n + t(' 条删除记录？只解除屏蔽，不立即生成，下次自动更新时才生效。');
+      ? t('恢复被删源？会清空 ') + n + t(' 条删除记录，源库里的条目会回来（手动删掉的、源库也没有的例外）。')
+      : t('清空 ') + n + t(' 条删除记录？只解除屏蔽，不改动现有源。');
     if (!confirm(msg)) return;
     $('#btnRestore').disabled = true;
     $('#btnClearRemoved').disabled = true;
@@ -784,15 +827,10 @@
       return ghPutFile('sources/sources.json', text, res.sha, restore ? 'feat: 恢复被删源' : 'chore: 清空删除记录')
         .then(function () {
           state.removed = [];
-          if (!restore) return false;
-          return dispatchWorkflow();
+          markPending();
+          renderRemoved();
+          toast(restore ? t('已清空删除记录，点「立即重新生成」后重新抓取') : t('已清空删除记录，点「立即重新生成」后生效'));
         });
-    }).then(function (triggered) {
-      renderRemoved();
-      toast(restore
-        ? (triggered ? t('已清空删除记录，正在重新抓取（约 1 分钟）') : t('已清空删除记录，等下次自动更新'))
-        : t('已清空删除记录，下次自动更新时生效'));
-      if (triggered) scheduleRefresh();
     }).catch(function (err) {
       renderRemoved();
       toast(err.message || t('操作失败'));
@@ -822,11 +860,10 @@
       var msg = (idx >= 0 ? 'chore: 更新视频源 ' : 'feat: 新增视频源 ') + payload.name;
       return ghPutFile('sources/sources.json', text, res.sha, msg).then(function () {
         state.sources = list;
-        return dispatchWorkflow();
-      }).then(function (triggered) {
+        markPending();
         renderAll();
-        toast(triggered ? t('已提交，后台正在重新生成（约 2 分钟）') : t('已提交，等待下一次自动更新'));
-        scheduleRefresh();
+        toast(idx >= 0 ? t('已保存，点「立即重新生成」或等下次自动更新生效')
+          : t('已新增，点「立即重新生成」验证并发布'));
       });
     });
   }
@@ -851,13 +888,11 @@
         state.sources = doc.sources;
         state.removed = doc.removed || [];
         delete state.results[id];
+        markPending();
         return clearFeedsIfEmpty(doc.sources.length).then(function (cleared) {
-          return dispatchWorkflow().then(function () { return cleared; });
+          renderAll();
+          toast(t('已删除') + (cleared ? t('，已清空源库订阅') : '') + t('，点「立即重新生成」后同步到订阅'));
         });
-      }).then(function (cleared) {
-        renderAll();
-        toast(t('已删除并提交') + (cleared ? t('，已清空源库订阅') : ''));
-        scheduleRefresh();
       });
     });
   }
@@ -920,12 +955,10 @@
       var text = JSON.stringify(doc, null, 2) + '\n';
       return ghPutFile('sources/sources.json', text, res.sha, 'feat: 新增 ' + added + t(' 个视频接口')).then(function () {
         state.sources = list;
-        return dispatchWorkflow();
-      }).then(function (triggered) {
+        markPending();
         renderAll();
         toast(t('已加入 ') + added + t(' 个接口') + (dup ? t('（跳过 ') + dup + t(' 个重复）') : '') +
-          (triggered ? t('，后台开始验证（约 2 分钟）') : t('，等待下一次自动更新')));
-        scheduleRefresh();
+          t('，点「立即重新生成」验证并发布'));
       });
     }).catch(function (err) { toast(err.message || t('写入失败')); });
   }
@@ -1008,12 +1041,10 @@
       });
       doc.feeds = clean;
       var text = JSON.stringify(doc, null, 2) + '\n';
-      return ghPutFile('sources/feeds.json', text, res.sha, 'feat: 导入源库 ' + urls.length + t(' 个'))
-        .then(function () { return dispatchWorkflow(); })
-        .then(function (triggered) {
-          toast(triggered ? (t('已导入 ') + urls.length + t(' 个源库，云端正在抓取（约 1 分钟）')) : t('已保存，等待下一次自动更新'));
-          scheduleRefresh();
-        });
+      return ghPutFile('sources/feeds.json', text, res.sha, 'feat: 导入源库 ' + urls.length + t(' 个')).then(function () {
+        markPending();
+        toast(t('已保存 ') + urls.length + t(' 个源库，点「立即重新生成」后抓取'));
+      });
     }).catch(function (err) {
       toast(err.message || t('操作失败'));
     });
@@ -1070,7 +1101,7 @@
     $('#fGroup').value = source ? groupOf(source) : '综合';
     $('#fEnabled').value = source && source.enabled === false ? '0' : '1';
     $('#fNote').value = source ? (source.note || '') : '';
-    $('#editHint').textContent = t('保存会直接提交到仓库的 sources/sources.json，并在后台触发一次检测；令牌只留在本机浏览器。');
+    $('#editHint').textContent = t('保存会提交到仓库的 sources/sources.json，不会自动跑云端生成；需要发布时点「立即重新生成」。令牌只留在本机浏览器。');
     $('#editHint').className = 'hint';
     openModal('#modalEdit');
   }
