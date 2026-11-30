@@ -1,4 +1,15 @@
 {
   "version": 1,
-  "feeds": []
+  "feeds": [
+    {
+      "name": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/looomix/box/refs/heads/main/20251115.json/",
+      "enabled": true
+    },
+    {
+      "name": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/looomix/box/refs/heads/main/20260610.json",
+      "enabled": true
+    }
+  ]
 }
