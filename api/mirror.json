@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-11-30T09:22:15Z",
+  "updated_at": "2026-12-08T04:43:38Z",
   "files": [
     {
       "file": "api/tvbox.json",
       "label": "TVBox / 影视仓 单仓配置（type 1）",
       "kind": "config",
-      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json",
+      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.json",
       "mirrors": [
         {
           "name": "ghproxy 加速",
-          "url": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json",
+          "url": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.json",
           "kind": "primary"
         },
         {
           "name": "gh-proxy 加速",
-          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json",
+          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.json",
           "kind": "backup"
         },
         {
           "name": "ghfast 加速",
-          "url": "https://ghfast.top/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json",
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.json",
           "kind": "backup"
         },
         {
           "name": "Raw 直连",
-          "url": "https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json",
+          "url": "https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.json",
           "kind": "backup"
         },
         {
           "name": "GitHub Pages 备用",
-          "url": "https://looomix.github.io/TVbox-Configs/api/tvbox.json",
+          "url": "https://Xinmeng520.github.io/TVbox-Configs/api/tvbox.json",
           "kind": "backup"
         }
       ]
@@ -38,31 +38,31 @@
       "file": "api/moontv.json",
       "label": "MoonTV / LunaTV / KatelyaTV / DecoTV / MoonTVPlus 视频源",
       "kind": "config",
-      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/moontv.json",
+      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/moontv.json",
       "mirrors": [
         {
           "name": "ghproxy 加速",
-          "url": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/moontv.json",
+          "url": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/moontv.json",
           "kind": "primary"
         },
         {
           "name": "gh-proxy 加速",
-          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/moontv.json",
+          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/moontv.json",
           "kind": "backup"
         },
         {
           "name": "ghfast 加速",
-          "url": "https://ghfast.top/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/moontv.json",
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/moontv.json",
           "kind": "backup"
         },
         {
           "name": "Raw 直连",
-          "url": "https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/moontv.json",
+          "url": "https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/moontv.json",
           "kind": "backup"
         },
         {
           "name": "GitHub Pages 备用",
-          "url": "https://looomix.github.io/TVbox-Configs/api/moontv.json",
+          "url": "https://Xinmeng520.github.io/TVbox-Configs/api/moontv.json",
           "kind": "backup"
         }
       ]
@@ -71,31 +71,31 @@
       "file": "api/list.json",
       "label": "OuonnkiTV / KVideo / LibreTV 通用源清单",
       "kind": "config",
-      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/list.json",
+      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/list.json",
       "mirrors": [
         {
           "name": "ghproxy 加速",
-          "url": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/list.json",
+          "url": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/list.json",
           "kind": "primary"
         },
         {
           "name": "gh-proxy 加速",
-          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/list.json",
+          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/list.json",
           "kind": "backup"
         },
         {
           "name": "ghfast 加速",
-          "url": "https://ghfast.top/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/list.json",
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/list.json",
           "kind": "backup"
         },
         {
           "name": "Raw 直连",
-          "url": "https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/list.json",
+          "url": "https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/list.json",
           "kind": "backup"
         },
         {
           "name": "GitHub Pages 备用",
-          "url": "https://looomix.github.io/TVbox-Configs/api/list.json",
+          "url": "https://Xinmeng520.github.io/TVbox-Configs/api/list.json",
           "kind": "backup"
         }
       ]
@@ -104,31 +104,31 @@
       "file": "api/sources.txt",
       "label": "纯文本源清单（可粘贴导入）",
       "kind": "text",
-      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/sources.txt",
+      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/sources.txt",
       "mirrors": [
         {
           "name": "ghproxy 加速",
-          "url": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/sources.txt",
+          "url": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/sources.txt",
           "kind": "primary"
         },
         {
           "name": "gh-proxy 加速",
-          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/sources.txt",
+          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/sources.txt",
           "kind": "backup"
         },
         {
           "name": "ghfast 加速",
-          "url": "https://ghfast.top/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/sources.txt",
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/sources.txt",
           "kind": "backup"
         },
         {
           "name": "Raw 直连",
-          "url": "https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/sources.txt",
+          "url": "https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/sources.txt",
           "kind": "backup"
         },
         {
           "name": "GitHub Pages 备用",
-          "url": "https://looomix.github.io/TVbox-Configs/api/sources.txt",
+          "url": "https://Xinmeng520.github.io/TVbox-Configs/api/sources.txt",
           "kind": "backup"
         }
       ]
@@ -137,31 +137,31 @@
       "file": "api/tvbox.txt",
       "label": "TVBox / 影视仓 多仓 TXT 入口",
       "kind": "text",
-      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.txt",
+      "primary": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.txt",
       "mirrors": [
         {
           "name": "ghproxy 加速",
-          "url": "https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.txt",
+          "url": "https://ghproxy.net/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.txt",
           "kind": "primary"
         },
         {
           "name": "gh-proxy 加速",
-          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.txt",
+          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.txt",
           "kind": "backup"
         },
         {
           "name": "ghfast 加速",
-          "url": "https://ghfast.top/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.txt",
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.txt",
           "kind": "backup"
         },
         {
           "name": "Raw 直连",
-          "url": "https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.txt",
+          "url": "https://raw.githubusercontent.com/Xinmeng520/TVbox-Configs/main/api/tvbox.txt",
           "kind": "backup"
         },
         {
           "name": "GitHub Pages 备用",
-          "url": "https://looomix.github.io/TVbox-Configs/api/tvbox.txt",
+          "url": "https://Xinmeng520.github.io/TVbox-Configs/api/tvbox.txt",
           "kind": "backup"
         }
       ]
