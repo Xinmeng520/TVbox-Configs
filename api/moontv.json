@@ -66,11 +66,6 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "detail": "https://apilsbzy1.com"
     },
-    "apimaoyanapitopd965": {
-      "name": "猫眼",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "detail": "https://api.maoyanapi.top"
-    },
     "apiniuniuzyme512b": {
       "name": "牛牛",
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
@@ -220,6 +215,11 @@
       "name": "红牛",
       "api": "http://hongniuzy2.com/api.php/provide/vod",
       "detail": "http://hongniuzy2.com"
+    },
+    "hsckzy888comc558": {
+      "name": "X色仓库",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "detail": "https://hsckzy888.com"
     },
     "hsckzyxyze46f": {
       "name": "黄色仓库",
